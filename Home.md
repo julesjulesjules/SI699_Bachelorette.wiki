@@ -1,6 +1,2 @@
-Welcome to the SI699_Bachelorette wiki!
-
-What have we done so far: 
-* Made dataset (bachelorette_forprediction.csv)
-* Created iterative random forest predictor (to replicate weekly predictions)
+Here We'll Give a Summary of Sorts -- what we were trying to do, what our results were
 
