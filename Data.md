@@ -2,3 +2,43 @@
 2. Twitter data 
 3. How did we make any variables that were 'made'
 4. Missing, how were those handled
+
+## Data Downloads
+
+
+## Bachelorette and Contestant Occupations
+For both the Bachelorettes and Contestants, occupations were grouped into the following categories: 
+* Management/Business/Financial Operations
+* Computer and Mathematical
+* Architecture and Engineering
+* Life, Physical, and Social Science
+* Community and Social Service
+* Legal
+* Educational and Library
+* Art and Design
+* Entertainment and Media
+* Sports
+* Healthcare
+* Food Preparation and Serving
+* Building/Grounds/Maintenance/Construction
+* Personal Care and Service
+* Sales
+* Office and Administrative Support
+* Farming/Fishing/Forestry
+* Transportation
+* Military
+This list was modified from https://www.bls.gov/soc/2018/major_groups.htm, visited on February 7th, 2019. Based on the abundance and perceived diversity of the Management/Business/Financial Operations category in the Contestant data, it was decided that it should be broken down further into the following categories: 
+* Executive
+* Entrepreneur
+* Real Estate/Realtor
+* Accounting
+* Consultant
+* Analyst
+* Finance/Investment/Banking
+* Contractor/Developer
+* Manager
+* Business Owner
+An 'Other' category was added, to provide a group for those listed occupations that did not fit into one of the predefined categories.
+In order to group the occupations, each team member worked through the list of contestants, making a new column with the occupation group they thought fit best. Then the lists were compiled side-by-side, and disagreements were discussed until consensus was formed. 
+
+WE NEED TO INCLUDE THE RULES THAT CAME UP MOST OFTEN FOR US (MANAGER RULES, SALES RULES, FITNESS AS PERSONAL CARE)
