@@ -5,6 +5,14 @@
 
 ## Data Downloads
 
+DEMOGRAPHIC DATASET - manually edited to ensure better matching (periods removed from abbreviated nicknames, X's added for missing last names, occupation grouping added)
+
+***
+## Seasons
+
+INCLUDE WHY SOME SEASONS WERE NOT INCLUDED
+
+Season 3 - We had no demographic data for
 
 ***
 
