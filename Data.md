@@ -13,6 +13,7 @@ DEMOGRAPHIC DATASET - manually edited to ensure better matching (periods removed
 INCLUDE WHY SOME SEASONS WERE NOT INCLUDED
 
 Season 3 - We had no demographic data for
+Season 7 - Two Ryan M's that could not be reconciled in merge
 
 ***
 
