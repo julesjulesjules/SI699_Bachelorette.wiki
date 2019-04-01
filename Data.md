@@ -8,6 +8,13 @@
 DEMOGRAPHIC DATASET - manually edited to ensure better matching (periods removed from abbreviated nicknames, X's added for missing last names, occupation grouping added, first names changed to nicknames used in contest)
 
 ***
+
+# Files Involved in Data Cleaning Process
+
+ette_cont_occ_group.csv, bachelorette_538.csv, bachelorettes.csv go into MakingBacheloretteSet.ipynb, which outputs bachelorette_forprediction.csv
+
+***
+
 ## Seasons
 
 INCLUDE WHY SOME SEASONS WERE NOT INCLUDED
