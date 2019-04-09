@@ -31,6 +31,12 @@ DEMOGRAPHIC DATASET - manually edited to ensure better matching (periods removed
 ***
 # Twitter Data 
 Twitter Data was access through University of Michigan School of Information Twitter database. 
+
+Queries:
+The Bachelorette, #BacheloretteABC, #Bachelorettenation, #Bachelorettenews, #TheBachelorette, #BachleoretteMonday, #Bachelorettefantasyleague, #Bachbracket
+
+The Bachelor, #BachelorABC, #Bachelornation, #Bachelornews, #TheBachelor, #BachelorMonday, #Bachelorfantasyleague, #Bachbracket
+
 ***
 
 # Files Involved in Data Cleaning Process
