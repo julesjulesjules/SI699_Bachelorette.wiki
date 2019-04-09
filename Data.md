@@ -5,8 +5,32 @@
 
 ## Data Downloads
 
+**bachelorette_538.csv**  
+https://www.kaggle.com/fivethirtyeight/fivethirtyeight-bachelorette-dataset/version/4  
+Downloaded on 1/22/2019
+
+**bachelors.csv**  
+**bachelorettes.csv**  
+**bachelor-contestants.csv**  
+**bachelorette-contestants.csv**  
+https://www.kaggle.com/brianbgonz/the-bachelorette-contestants  
+Downloaded on 1/22/2019  
+
+**ette_showtimes.csv**  
+Data taken from each season's bachelorette Wikipedia page  
+Accessed from https://en.wikipedia.org/wiki/The_Bachelorette
+
+**ette_cont_occ_group.csv**  
+
+
+
+
+
 DEMOGRAPHIC DATASET - manually edited to ensure better matching (periods removed from abbreviated nicknames, X's added for missing last names, occupation grouping added, first names changed to nicknames used in contest)
 
+***
+# Twitter Data 
+Twitter Data was access through University of Michigan School of Information Twitter database. 
 ***
 
 # Files Involved in Data Cleaning Process
@@ -19,8 +43,10 @@ ette_cont_occ_group.csv, bachelorette_538.csv, bachelorettes.csv go into MakingB
 
 INCLUDE WHY SOME SEASONS WERE NOT INCLUDED
 
-Season 3 - We had no demographic data for
-Season 7 - Two Ryan M's that could not be reconciled in merge
+**Bachelorette Seasons NOT Included**  
+Season 3 - No demographic data  
+Season 7 - Two Ryan M's that could not be reconciled in merge  
+Seasons 1-7 - Twitter data could only be accessed for 2012 and later 
 
 ***
 
