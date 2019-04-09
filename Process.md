@@ -24,3 +24,9 @@ Twitter mentions (total, positive, negative, neutral, with word choose, with wor
 Dates
 Roses
 
+
+Variables included to train/test:
+If using sentiment option
+If using weighted option
+If using past/present option
+
