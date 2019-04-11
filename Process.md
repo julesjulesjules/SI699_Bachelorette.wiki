@@ -2,10 +2,12 @@
 2. How does the system account for the process of the show?
 
 ***
-**Models**  
-Baseline  
+# Models
+**Baseline**  
+The baseline for our project was a random selection. Our initial intention was to be able to improve prediction to better than chance. For the random baseline, each week a random name was selected from the remaining contestants and compared with the actual winner of the season.    
 
-Survival Analysis  
+**Survival Analysis**  
+During the first stages of this project, we implemented a survival analysis using _lifelines_ for Python (https://lifelines.readthedocs.io/en/latest/).  
 
 Random Forest  
 
