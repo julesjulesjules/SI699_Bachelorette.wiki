@@ -3,7 +3,7 @@
 
 ***
 **Models**  
-Baseline - Random  
+Baseline  
 
 Survival Analysis  
 
