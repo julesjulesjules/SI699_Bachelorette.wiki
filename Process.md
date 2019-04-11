@@ -7,11 +7,13 @@
 The baseline for our project was a random selection. Our initial intention was to be able to improve prediction to better than chance. For the random baseline, each week a random name was selected from the remaining contestants and compared with the actual winner of the season.    
 
 **Survival Analysis**  
-During the first stages of this project, we implemented a survival analysis using _lifelines_ for Python (https://lifelines.readthedocs.io/en/latest/).  
+During the first stages of this project, we implemented a survival analysis using _lifelines_ for Python (0.18.5)(https://lifelines.readthedocs.io/en/latest/). Due to the small dataset, the analysis was not successful in providing any meaning to the analysis.  
 
-Random Forest  
+**Random Forest**  
+sklearn Random Forest Classifier (XXX version) (https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html)
 
-Naive Bayes  
+**Naive Bayes**
+sklearn Naive Bayes (XXX Version) (https://scikit-learn.org/stable/modules/generated/sklearn.naive_bayes.GaussianNB.html)  
 
 ***
 **Methods**  
@@ -19,6 +21,7 @@ Train on week of Seasons 8-13, predict week of Season 14
 
 Use raw features (as calculated)  
 Use weighted features  
+Use past/current (moving average) 
 
 Features included:  
 Demographic (age, occupation)
