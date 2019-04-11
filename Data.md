@@ -3,7 +3,7 @@
 3. How did we make any variables that were 'made'
 4. Missing, how were those handled
 
-## Data Downloads
+# Data Downloads
 
 **bachelorette_538.csv**  
 https://www.kaggle.com/fivethirtyeight/fivethirtyeight-bachelorette-dataset/version/4  
@@ -21,9 +21,6 @@ Data taken from each season's bachelorette Wikipedia page
 Accessed from https://en.wikipedia.org/wiki/The_Bachelorette
 
 **ette_cont_occ_group.csv**  
-
-
-
 
 
 DEMOGRAPHIC DATASET - manually edited to ensure better matching (periods removed from abbreviated nicknames, X's added for missing last names, occupation grouping added, first names changed to nicknames used in contest)
@@ -46,8 +43,6 @@ ette_cont_occ_group.csv, bachelorette_538.csv, bachelorettes.csv go into MakingB
 ***
 
 ## Seasons
-
-INCLUDE WHY SOME SEASONS WERE NOT INCLUDED
 
 **Bachelorette Seasons NOT Included**  
 Season 3 - No demographic data  
