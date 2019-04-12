@@ -1,7 +1,10 @@
+NOTES: (To remove when page is finished)
 1. Where did the show data come from?
 2. Twitter data 
 3. How did we make any variables that were 'made'
 4. Missing, how were those handled
+
+
 
 # Data Downloads
 
@@ -95,3 +98,43 @@ In order to group the occupations, each team member worked through the list of c
 WE NEED TO INCLUDE THE RULES THAT CAME UP MOST OFTEN FOR US (MANAGER RULES, SALES RULES, FITNESS AS PERSONAL CARE)
 
 ***
+
+## Variables Used In bachelorette_forprediction.csv
+
+| Variable | Creation Rules | Format |
+| --- | --- | --- |
+| SHOW |||
+| SEASON |||
+| ETTE_NAME |||
+| CONTESTANT |||
+| NAME |||
+| AGE |||
+| ELIMINATION-# || (1-10) |
+| DATES-# || (1-10) |
+| FIR-# || (1-10) |
+| ROSE-# || (1-10) | 
+| ##.#-Negative || (2-11) |
+| ##.#-Positive || (2-11) |
+| ##.#-Neutral || (2-11) |
+| ##.#-choose || (2-11) |
+| ##.#-win || (2-11) |
+| AGE_DIFF |||
+| AGE_DIFF_MEAN_POOL |||
+| AGE_DIFF_CAT |||
+| SAME_CITY |||
+| SAME_STATE |||
+| SAME_REGION |||
+| SAME_OCCUPATIONGROUP |||
+| TOP_THREE |||
+| WINNER |||
+| PAST_POS_# || (4-12) |
+| PAST_NEG_# || (4-12) |
+| PAST_NEU_# || (4-12) |
+| PAST_TOT_# || (4-12) |
+| PAST_WIN_# || (4-12) |
+| PAST_CHOOSE_# || (4-12) |
+| PERC_POS_# || (1-10) |
+| PERC_NEG_# || (1-10) |
+| PERC_NEU_# || (1-10) |
+| PERC_WIN_# || (1-10) |
+| PERC_CHOOSE_# || (1-10) |
