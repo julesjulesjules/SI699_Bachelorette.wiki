@@ -101,16 +101,16 @@ WE NEED TO INCLUDE THE RULES THAT CAME UP MOST OFTEN FOR US (MANAGER RULES, SALE
 
 ## Variables Used In bachelorette_forprediction.csv
 
-| Variable | Creation Rules | Format |
-| --- | --- | --- |
-| SHOW |||
-| SEASON |||
-| ETTE_NAME |||
-| CONTESTANT |||
-| NAME |||
-| AGE |||
-| ELIMINATION-# || (1-10) |
-| DATES-# || (1-10) |
+| Variable | Description | Format | Creation Rules |
+| --- | --- | --- | --- |
+| SHOW | Name of the show | String; 'Bachelorette' ||
+| SEASON | Season the contestant participated in | Integer; 8-14 ||
+| ETTE_NAME | Name of the Bachelorette for the season | String; First and Last Name ||
+| CONTESTANT | Season, first name, and first initial of the contestant | String; ##_FIRSTNAME_FIRSTINITIAL ||
+| NAME | Name of the contestant | String; First and Last name ||
+| AGE | Age of the contestant | Integer ||
+| ELIMINATION-# | From 538 | (1-10) ||
+| DATES-# | From 538 | (1-10) ||
 | FIR-# || (1-10) |
 | ROSE-# || (1-10) | 
 | ##.#-Negative || (2-11) |
