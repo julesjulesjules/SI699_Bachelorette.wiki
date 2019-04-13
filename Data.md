@@ -111,8 +111,8 @@ WE NEED TO INCLUDE THE RULES THAT CAME UP MOST OFTEN FOR US (MANAGER RULES, SALE
 | AGE | Age of the contestant | Integer ||
 | ELIMINATION-# | From 538 | (1-10) ||
 | DATES-# | From 538 | (1-10) ||
-| FIR-# | Extracted from Elimination | (1-10) ||
-| ROSE-# | Extracted from Elimination | (1-10) || 
+| FIR-# | Extracted from Elimination; One if the contestant received a "first impression rose" from the Bachelorette in the given week | (1-10); Binary | 1 if the value for "ELIMINATION-#" equaled 'R1' |
+| ROSE-# | Extracted from Elimination; One if the contestant received a rose from the Bachelorette in the given week | (1-10); Binary | 1 if the value for "ELIMINATION-#" equaled 'R' | 
 | ##.#-Negative | Using sentiment analysis on tweets extracted from ... | (2-11) ||
 | ##.#-Positive | Using sentiment analysis on tweets extracted from ... | (2-11) ||
 | ##.#-Neutral | Using sentiment analysis on tweets extracted from ... | (2-11) ||
@@ -126,7 +126,7 @@ WE NEED TO INCLUDE THE RULES THAT CAME UP MOST OFTEN FOR US (MANAGER RULES, SALE
 | SAME_REGION ||||
 | SAME_OCCUPATIONGROUP ||||
 | TOP_THREE ||||
-| WINNER ||||
+| WINNER | If the contestant was the winner chosen by the Bachelorette for their season | Binary | 1 if the contestant had a 'W' in any of their "ELIMINATION-#" columns |
 | PAST_POS_# || (4-12) ||
 | PAST_NEG_# || (4-12) ||
 | PAST_NEU_# || (4-12) ||
