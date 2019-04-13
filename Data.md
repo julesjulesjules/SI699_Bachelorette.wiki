@@ -111,11 +111,11 @@ WE NEED TO INCLUDE THE RULES THAT CAME UP MOST OFTEN FOR US (MANAGER RULES, SALE
 | AGE | Age of the contestant | Integer ||
 | ELIMINATION-# | From 538 | (1-10) ||
 | DATES-# | From 538 | (1-10) ||
-| FIR-# || (1-10) |
-| ROSE-# || (1-10) | 
-| ##.#-Negative || (2-11) |
-| ##.#-Positive || (2-11) |
-| ##.#-Neutral || (2-11) |
+| FIR-# | Extracted from Elimination | (1-10) ||
+| ROSE-# | Extracted from Elimination | (1-10) || 
+| ##.#-Negative | Using sentiment analysis on tweets extracted from ... | (2-11) ||
+| ##.#-Positive | Using sentiment analysis on tweets extracted from ... | (2-11) ||
+| ##.#-Neutral | Using sentiment analysis on tweets extracted from ... | (2-11) ||
 | ##.#-choose || (2-11) |
 | ##.#-win || (2-11) |
 | AGE_DIFF |||
