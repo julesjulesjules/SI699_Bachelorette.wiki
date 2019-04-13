@@ -125,14 +125,18 @@ WE NEED TO INCLUDE THE RULES THAT CAME UP MOST OFTEN FOR US (MANAGER RULES, SALE
 | SAME_STATE ||||
 | SAME_REGION ||||
 | SAME_OCCUPATIONGROUP ||||
-| TOP_THREE ||||
+| TOP_THREE | If the contestant was one of the last three left in the competition for their season | Binary ||
 | WINNER | If the contestant was the winner chosen by the Bachelorette for their season | Binary | 1 if the contestant had a 'W' in any of their "ELIMINATION-#" columns |
-| PAST_POS_# || (4-12) ||
-| PAST_NEG_# || (4-12) ||
-| PAST_NEU_# || (4-12) ||
-| PAST_TOT_# || (4-12) ||
-| PAST_WIN_# || (4-12) ||
-| PAST_CHOOSE_# || (4-12) ||
+| PAST_POS_# | Calculated from ##.#-Positive; Running average of the past tweets with positive sentiment | (4-12); Numeric | “Past” for Week 3 == (Week 1 + Week 2) / 2
+“Past” for Week 4 == (“Past” for Week 3 + Week 3) / 2
+“Past” for Week 5 == (“Past” for Week 4 + Week 4) / 2
+...
+ |
+| PAST_NEG_# | Calculated from ##.#-Negative; Running average of the past tweets with negative sentiment | (4-12) ||
+| PAST_NEU_# | Calculated from ##.#-Neutral; Running average of the past tweets with neutral sentiment | (4-12) ||
+| PAST_TOT_# | Calculated from ##.#-Total; Running average of the total past tweets | (4-12) ||
+| PAST_WIN_# | Calculated from ##.#-win; Running average of the past tweets that mention 'win' | (4-12) ||
+| PAST_CHOOSE_# | Calculated from ##.#-choose; Running average of the past tweets that mention 'choose' | (4-12) ||
 | PERC_POS_# || (1-10) ||
 | PERC_NEG_# || (1-10) ||
 | PERC_NEU_# || (1-10) ||
