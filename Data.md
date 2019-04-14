@@ -30,7 +30,7 @@ DEMOGRAPHIC DATASET - manually edited to ensure better matching (periods removed
 
 ***
 # Twitter Data 
-Twitter Data was accessed through University of Michigan School of Information Twitter database. This database contains (some percent) of all tweets from (year-year). Tweets that contained the following queries (in what date ranges?) were pulled from the database and used for the analysis:
+Twitter Data was accessed through University of Michigan School of Information Twitter database. The Tweets contained in the database are a 10% sequential sample from the entire Tweet stream. It covers July 2011 - present, but there are multiple holes in between due to data collection and contract issues.  Tweets that contained the following queries (in what date ranges?) were pulled from the database and used for the analysis:
 
 Queries:
 The Bachelorette, #BacheloretteABC, #Bachelorettenation, #Bachelorettenews, #TheBachelorette, #BachleoretteMonday, #Bachelorettefantasyleague, #Bachbracket
