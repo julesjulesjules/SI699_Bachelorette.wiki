@@ -118,13 +118,14 @@ WE NEED TO INCLUDE THE RULES THAT CAME UP MOST OFTEN FOR US (MANAGER RULES, SALE
 | ##.#-Neutral | Using sentiment analysis on tweets extracted from ... | (2-11) ||
 | ##.#-choose | Count of the time the word "choose" was used in a tweet containing the name of each contestant | (2-11) ||
 | ##.#-win | Count of the time the word "win" was used in a tweet containing the name of each contestant | (2-11) ||
-| AGE_DIFF | The difference in age between the contestant and the Bachelorette |||
-| AGE_DIFF_MEAN_POOL | The difference in age between the contestant and the mean age of all contestants for the season |||
-| AGE_DIFF_CAT ||||
-| SAME_CITY ||||
-| SAME_STATE ||||
-| SAME_REGION ||||
-| SAME_OCCUPATIONGROUP ||||
+| AGE_DIFF | The difference in age between the contestant and the Bachelorette | Numeric | Bachelorette age - Contestant age |
+| AGE_DIFF_MEAN_POOL | The difference in age between the contestant and the mean age of all contestants for the season | Numeric | Contestant age - Mean contestant age |
+| AGE_DIFF_CAT | Calculated from AGE_DIFF; Categorical binning of the difference in age between the contestant and the Bachelorette | Numeric | value == 4 if the age difference is missing, value == 
+0 if the contestant is younger than the Bachelorette, value == 1 if the contestant and the Bachelorette are the same age, value == 2 if the contestant is older than the Bachelorette
+| SAME_CITY | If the contestant and the Bachelorette have the same hometown city | Binary ||
+| SAME_STATE | If the contestant and the Bachelorette have the same hometown state | Binary ||
+| SAME_REGION | If the contestant and the Bachelorette have a hometown state in the same region | Binary ||
+| SAME_OCCUPATIONGROUP | If the contestant and the Bachelorette have an occupation in the same categorical grouping | Binary ||
 | TOP_THREE | If the contestant was one of the last three left in the competition for their season | Binary ||
 | WINNER | If the contestant was the winner chosen by the Bachelorette for their season | Binary | 1 if the contestant had a 'W' in any of their "ELIMINATION-#" columns |
 | PAST_POS_# | Calculated from ##.#-Positive; Running average of the past tweets with positive sentiment | (4-12); Numeric | “Past” for Week 3 == (Week 1 + Week 2) / 2 ; “Past” for Week 4 == (“Past” for Week 3 + Week 3) / 2 ; “Past” for Week 5 == (“Past” for Week 4 + Week 4) / 2 ; ... |
