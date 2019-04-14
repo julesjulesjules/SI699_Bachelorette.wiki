@@ -2,8 +2,13 @@ Results/comments from the other processes we tried
 Predicting the Winner & Predicting Top 3?
 
 ## Baseline: Random
+### Predicting the Winner
 [[https://github.com/julesjulesjules/SI699_Bachelorette/blob/master/wiki_images/Baseline%20-%20Winner.png]]  
+(1-2 sentences of commentary) 
+
+### Predicting the Top Three Contestants
 [[https://github.com/julesjulesjules/SI699_Bachelorette/blob/master/wiki_images/Baseline%20-%20Top%203.png]]
+(1-2 sentences of commentary) 
 
 ### Using Random Forest Classification
 ## Demographic/Show Information Only
