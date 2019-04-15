@@ -32,6 +32,8 @@ These results were obtained by creating a system that randomly chose a contestan
 
 ### Using Naive Bayes Classification
 ## Demographic/Show Information Only
+[[https://github.com/julesjulesjules/SI699_Bachelorette/blob/master/wiki_images/Naive%20Bayes%20-%20Demographic%20and%20Show%20Data%20-%20Winner.png]]
+(1-2 sentences commentary)
 
 ## Demographic/Show Information & Raw Twitter Data
 
