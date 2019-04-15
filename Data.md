@@ -37,15 +37,15 @@ The Bachelorette, #BacheloretteABC, #Bachelorettenation, #Bachelorettenews, #The
 
 The Bachelor, #BachelorABC, #Bachelornation, #Bachelornews, #TheBachelor, #BachelorMonday, #Bachelorfantasyleague, #Bachbracket  
 
-|StartDate|EndDate|
-|---------|-------|
-|05-14-2012|07-23-2012|
-|05-27-2013|08-05-2013|
-|05-19-2014|07-28-2014|
-|05-18-2015|07-27-2015|
-|05-23-2016|08-01-2016|
-|05-22-2017|08-07-2017|
-|05-28-2018|08-06-2018|
+|StartDate|EndDate|Season|
+|---------|-------|------|
+|05-14-2012|07-23-2012|8|
+|05-27-2013|08-05-2013|9|
+|05-19-2014|07-28-2014|10|
+|05-18-2015|07-27-2015|11|
+|05-23-2016|08-01-2016|12|
+|05-22-2017|08-07-2017|13|
+|05-28-2018|08-06-2018|14|
 
 Aggregation and analysis included Sentiment Analysis (_textblob_ (0.15.3)) and raw counts. Each Tweet was classified as Positive, Neutral, or Negative using the textblob sentiment analysis, then the results were counted for each contestant - if the Tweet contained the first name of the contestant. In addition to sentiment, Tweets were counted if they contained the word "win" or "choose" and the contestant's first name. In order to ensure the model did not receive features that contained information about the following week's show, the counts were subsetted into weeks where the week was the start of the show of the previous week to just before the start of the show of the current week. The sentiment counts, win counts, choose counts, and total counts by week were used as features in the prediction model.
 
@@ -105,7 +105,7 @@ An 'Other' category was added, to provide a group for those listed occupations t
 
 In order to group the occupations, each team member worked through the list of contestants, making a new column with the occupation group they thought fit best. Then the lists were compiled side-by-side, and disagreements were discussed until consensus was formed. 
  
-There were occupations that could be classified in multiple categories that came up often that the team members agreed on additional rules to be consistent. If the listed occupation included 'Sales' in the description, it was categorized as 'Sales'. If the listed occupation included 'Manager' in the description, it was categorized as 'Manager'. For the occupation 'Sales Manager', the team agreed to categorize this as 'Sales' with the rationale being [ADD RATIONALE].  
+There were occupations that could be classified in multiple categories that came up often that the team members agreed on additional rules to be consistent. If the listed occupation included 'Sales' in the description, it was categorized as 'Sales'. If the listed occupation included 'Manager' in the description, it was categorized as 'Manager'. For the occupation 'Sales Manager', the team agreed to categorize this as 'Sales' with the rationale being sales is a more distinct skill set.  
 
 Occupations that were fitness-related (ie - Personal Trainer, Fitness Coach, etc.) were grouped as 'Personal Care and Service' since the projected purpose of these occupations is personal care focused. 
 ***
