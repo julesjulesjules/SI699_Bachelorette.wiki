@@ -1,5 +1,5 @@
-.center[# Predicting Who Will Win the Bachelorette's Heart]
-.center[### Does the Audience Know?]
+# Predicting Who Will Win the Bachelorette's Heart
+### Does the Audience Know?
 
 (the abstract, but clever)
 
