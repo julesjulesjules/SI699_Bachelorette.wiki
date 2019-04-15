@@ -1,7 +1,7 @@
 Results/comments from the other processes we tried
 Predicting the Winner & Predicting Top 3?
 
-## Baseline: Random
+# Baseline: Random
 These results were obtained by creating a system that randomly chose a contestant each week over the course of a season.
 
 ### Predicting the Winner
@@ -12,8 +12,11 @@ These results were obtained by creating a system that randomly chose a contestan
 [[https://github.com/julesjulesjules/SI699_Bachelorette/blob/master/wiki_images/Baseline%20-%20Top%203.png]]
 (1-2 sentences of commentary) 
 
-### Using Random Forest Classification
+# Using Random Forest Classification
 ## Demographic/Show Information Only
+
+### Predicting the Winner
+[[https://github.com/julesjulesjules/SI699_Bachelorette/blob/master/wiki_images/Random%20Forest%20-%20Demographic%20and%20Show%20Data%20-%20Winner.png]]
 
 ## Demographic/Show Information & Raw Twitter Data
 
@@ -30,8 +33,10 @@ These results were obtained by creating a system that randomly chose a contestan
 ## Demographic/Show Information & Weighted Normalized Past/Current Twitter Data
 
 
-### Using Naive Bayes Classification
+# Using Naive Bayes Classification
 ## Demographic/Show Information Only
+
+### Predicting the Winner
 [[https://github.com/julesjulesjules/SI699_Bachelorette/blob/master/wiki_images/Naive%20Bayes%20-%20Demographic%20and%20Show%20Data%20-%20Winner.png]]
 (1-2 sentences commentary)
 
