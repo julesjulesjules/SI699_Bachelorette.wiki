@@ -35,8 +35,18 @@ Twitter Data was accessed through University of Michigan School of Information T
 Queries:
 The Bachelorette, #BacheloretteABC, #Bachelorettenation, #Bachelorettenews, #TheBachelorette, #BachleoretteMonday, #Bachelorettefantasyleague, #Bachbracket
 
-The Bachelor, #BachelorABC, #Bachelornation, #Bachelornews, #TheBachelor, #BachelorMonday, #Bachelorfantasyleague, #Bachbracket
+The Bachelor, #BachelorABC, #Bachelornation, #Bachelornews, #TheBachelor, #BachelorMonday, #Bachelorfantasyleague, #Bachbracket  
 
+StartDate	EndDate
+05-23-2011	08-01-2011
+05-14-2012	07-23-2012
+05-27-2013	08-05-2013
+05-19-2014	07-28-2014
+05-18-2015	07-27-2015
+05-23-2016	08-01-2016
+05-22-2017	08-07-2017
+05-28-2018	08-06-2018
+_textblob_ (0.15.3)
 ***
 
 # Files Involved in Data Cleaning Process
