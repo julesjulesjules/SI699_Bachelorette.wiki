@@ -30,7 +30,7 @@ DEMOGRAPHIC DATASET - manually edited to ensure better matching (periods removed
 
 ***
 # Twitter Data 
-Twitter Data was accessed through University of Michigan School of Information Twitter database. The Tweets contained in the database are a 10% sequential sample from the entire Tweet stream. It covers July 2011 - present, but there are multiple holes in between due to data collection and contract issues.  Tweets that contained the following queries (in what date ranges?) were pulled from the database and used for the analysis:
+Twitter Data was accessed through University of Michigan School of Information Twitter database. The Tweets contained in the database are a 10% sequential sample from the entire Tweet stream. It covers July 2011 - present, but there are multiple holes in between due to data collection and contract issues.  Tweets that contained the following queries in the specified date ranges were pulled from the database and used for the analysis:
 
 Queries:
 The Bachelorette, #BacheloretteABC, #Bachelorettenation, #Bachelorettenews, #TheBachelorette, #BachleoretteMonday, #Bachelorettefantasyleague, #Bachbracket
@@ -39,7 +39,6 @@ The Bachelor, #BachelorABC, #Bachelornation, #Bachelornews, #TheBachelor, #Bache
 
 |StartDate|EndDate|
 |---------|-------|
-|05-23-2011|08-01-2011|
 |05-14-2012|07-23-2012|
 |05-27-2013|08-05-2013|
 |05-19-2014|07-28-2014|
@@ -48,8 +47,7 @@ The Bachelor, #BachelorABC, #Bachelornation, #Bachelornews, #TheBachelor, #Bache
 |05-22-2017|08-07-2017|
 |05-28-2018|08-06-2018|
 
-_textblob_ (0.15.3)
-***
+Aggregation and analysis included Sentiment Analysis (_textblob_ (0.15.3)) and raw counts. Each Tweet was classified as Positive, Neutral, or Negative using the textblob sentiment analysis, then the results were counted for each contestant - if the Tweet contained the first name of the contestant. In addition to sentiment, Tweets were counted if they contained the word "win" or "choose" and the contestant's first name. In order to ensure the model did not receive features that contained information about the following week's show, the counts were subsetted into weeks where the week was the start of the show of the previous week to just before the start of the show of the current week. The sentiment counts, win counts, choose counts, and total counts by week were used as features in the prediction model.
 
 # Files Involved in Data Cleaning Process
 
