@@ -104,9 +104,10 @@ This list was modified from https://www.bls.gov/soc/2018/major_groups.htm, visit
 An 'Other' category was added, to provide a group for those listed occupations that did not fit into one of the predefined categories.
 
 In order to group the occupations, each team member worked through the list of contestants, making a new column with the occupation group they thought fit best. Then the lists were compiled side-by-side, and disagreements were discussed until consensus was formed. 
+ 
+There were occupations that could be classified in multiple categories that came up often that the team members agreed on additional rules to be consistent. If the listed occupation included 'Sales' in the description, it was categorized as 'Sales'. If the listed occupation included 'Manager' in the description, it was categorized as 'Manager'. For the occupation 'Sales Manager', the team agreed to categorize this as 'Sales' with the rationale being [ADD RATIONALE].  
 
-WE NEED TO INCLUDE THE RULES THAT CAME UP MOST OFTEN FOR US (MANAGER RULES, SALES RULES, FITNESS AS PERSONAL CARE)
-
+Occupations that were fitness-related (ie - Personal Trainer, Fitness Coach, etc.) were grouped as 'Personal Care and Service' since the projected purpose of these occupations is personal care focused. 
 ***
 
 ## Variables Used In bachelorette_forprediction.csv
