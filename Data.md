@@ -124,11 +124,12 @@ Occupations that were fitness-related (ie - Personal Trainer, Fitness Coach, etc
 | DATES-# | From 538 | (1-10) ||
 | FIR-# | Extracted from Elimination; One if the contestant received a "first impression rose" from the Bachelorette in the given week | (1-10); Binary | 1 if the value for "ELIMINATION-#" equaled 'R1' |
 | ROSE-# | Extracted from Elimination; One if the contestant received a rose from the Bachelorette in the given week | (1-10); Binary | 1 if the value for "ELIMINATION-#" equaled 'R' | 
-| ##.#-Negative | Using sentiment analysis on tweets extracted from ... | (2-11) ||
-| ##.#-Positive | Using sentiment analysis on tweets extracted from ... | (2-11) ||
-| ##.#-Neutral | Using sentiment analysis on tweets extracted from ... | (2-11) ||
-| ##.#-choose | Count of the time the word "choose" was used in a tweet containing the name of each contestant | (2-11) ||
-| ##.#-win | Count of the time the word "win" was used in a tweet containing the name of each contestant | (2-11) ||
+| ##.#-Negative | Count of tweets classified with negative sentiment also containing the name of each contestant | Integer (2-11) ||
+| ##.#-Positive | Count of tweets classified with positive sentiment also containing the name of each contestant | Integer (2-11)||
+| ##.#-Neutral | Count of tweets classified with neutral sentiment also containing the name of each contestant | Integer (2-11) ||
+| ##.#-choose | Count of the time the word "choose" was used in a tweet containing the name of each contestant | Integer (2-11) ||
+| ##.#-win | Count of the time the word "win" was used in a tweet containing the name of each contestant | Integer (2-11) ||
+| ##.#-total | Count of tweets containing the name of each contestant | Integer (2-11) ||
 | AGE_DIFF | The difference in age between the contestant and the Bachelorette | Numeric | Bachelorette age - Contestant age |
 | AGE_DIFF_MEAN_POOL | The difference in age between the contestant and the mean age of all contestants for the season | Numeric | Contestant age - Mean contestant age |
 | AGE_DIFF_CAT | Calculated from AGE_DIFF; Categorical binning of the difference in age between the contestant and the Bachelorette | Numeric | value == 4 if the age difference is missing, value == 0 if the contestant is younger than the Bachelorette, value == 1 if the contestant and the Bachelorette are the same age, value == 2 if the contestant is older than the Bachelorette
