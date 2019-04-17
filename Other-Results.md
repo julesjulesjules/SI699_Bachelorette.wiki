@@ -12,6 +12,8 @@ These results were obtained by creating a system that randomly chose a contestan
 [[https://github.com/julesjulesjules/SI699_Bachelorette/blob/master/wiki_images/Baseline%20-%20Top%203.png]]
 (1-2 sentences of commentary) 
 
+***
+
 # Using Random Forest Classification
 ## Demographic/Show Information Only
 
@@ -39,6 +41,12 @@ These results were obtained by creating a system that randomly chose a contestan
 ## Demographic/Show Information & Weighted Raw Past/Current Twitter Data
 
 ## Demographic/Show Information & Normalized Twitter Data
+
+### Predicting the Winner
+[[https://github.com/julesjulesjules/SI699_Bachelorette/blob/master/wiki_images/Random%20Forest%20-%20Normalized%20-%20Winner.png]]
+
+### Predicting the Top Three
+[[https://github.com/julesjulesjules/SI699_Bachelorette/blob/master/wiki_images/Random%20Forest%20-%20Normalized%20-%20Top%20Three.png]]
 
 ## Demographic/Show Information & Normalized Past/Current Twitter Data
 
@@ -73,6 +81,14 @@ These results were obtained by creating a system that randomly chose a contestan
 ## Demographic/Show Information & Weighted Raw Past/Current Twitter Data
 
 ## Demographic/Show Information & Normalized Twitter Data
+
+### Predicting the Winner
+
+[[https://github.com/julesjulesjules/SI699_Bachelorette/blob/master/wiki_images/Naive%20Bayes%20-%20Normalized%20-%20Winner.png]]
+
+### Predicting the Top Three
+
+[[https://github.com/julesjulesjules/SI699_Bachelorette/blob/master/wiki_images/Naive%20Bayes%20-%20Normalized%20-%20Top%20Three.png]]
 
 ## Demographic/Show Information & Normalized Past/Current Twitter Data
 
