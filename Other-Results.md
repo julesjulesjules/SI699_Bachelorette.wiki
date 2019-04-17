@@ -46,6 +46,9 @@ These results were obtained by creating a system that randomly chose a contestan
 
 ## Demographic/Show Information & Raw Past/Current Twitter Data
 
+### Predicting the Winner
+[[https://github.com/julesjulesjules/SI699_Bachelorette/blob/master/wiki_images/Naive%20Bayes%20-%20PastCurrent%20-%20Winner.png]]
+
 ### Predicting the Top Three
 [[https://github.com/julesjulesjules/SI699_Bachelorette/blob/master/wiki_images/Naive%20Bayes%20-%20PastCurrent%20-%20Top%20Three.png]]
 
