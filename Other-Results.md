@@ -77,22 +77,6 @@ These results were obtained by creating a system that randomly chose a contestan
 [[https://github.com/julesjulesjules/SI699_Bachelorette/blob/master/wiki_images/Random%20Forest%20-%20Normalized%20-%20Top%20Three.png]]
 
 ***
-
-## Demographic/Show Information & Normalized Past/Current Twitter Data
-
-### Predicting the Winner
-
-### Predicting the Top Three
-
-***
-
-## Demographic/Show Information & Weighted Normalized Past/Current Twitter Data
-
-### Predicting the Winner
-
-### Predicting the Top Three
-
-***
 # Using Naive Bayes Classification
 ***
 ## Demographic/Show Information Only
@@ -155,7 +139,3 @@ These results were obtained by creating a system that randomly chose a contestan
 [[https://github.com/julesjulesjules/SI699_Bachelorette/blob/master/wiki_images/Naive%20Bayes%20-%20Normalized%20-%20Top%20Three.png]]
 
 ***
-
-## Demographic/Show Information & Normalized Past/Current Twitter Data
-
-## Demographic/Show Information & Weighted Normalized Past/Current Twitter Data
