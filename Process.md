@@ -10,22 +10,24 @@ The baseline for our project was a random selection. Our initial intention for t
 During the first stages of this project, we implemented a survival analysis using _lifelines_ for Python (0.18.5)(https://lifelines.readthedocs.io/en/latest/). Due to the small dataset, the analysis was not successful in providing any meaning to the analysis, so we proceeded with other models.
 
 **Random Forest**  
-sklearn Random Forest Classifier (XXX version) (https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html)
+Using scikit-learn, we implemented a Random Forest Classifier (0.20.0) (https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html).  
 
 **Naive Bayes**  
-sklearn Naive Bayes (XXX Version) (https://scikit-learn.org/stable/modules/generated/sklearn.naive_bayes.GaussianNB.html)  
+Using scikit-learn, we implemented a Naive Bayes Classifier (0.20.0) (https://scikit-learn.org/stable/modules/generated/sklearn.naive_bayes.GaussianNB.html) 
+
+The basic model setup was to train on one week of seasons 8-13, and predict the winner of Season 14 from the remaining contestants in that week, which gave us 10 weeks to predict the winner where the pool of remaining contestants got smaller. 
 
 ***
 **Methods**  
-We thought about how to appropriately split our data set to provide a realistic approach to this prediction task and decided to split our data into the training set, which included The Bachelorette Seasons 8-13, and our test set which was The Bachelorette Season 14. The basic model setup was to train on one week of seasons 8-13, and predict the winner of Season 14 from the remaining contestants in that week, which gave us 10 weeks to predict the winner where the pool of remaining contestants got smaller.
+To ensure that there was no data leakage and that we were using a reasonable split method, we thought about how to realistically approach the elimination of people over a 10 week period and if, as the end got closer, Twitter users would be able to better tell who would win the bachelorette's heart. The initial model looked at training on all of the data rather than week-by-week;  however, to provide a more realistic approach, where a Twitter user watched or is watching weekly. The train/test split gives us Seasons 8-13 as training and then we will predict the winner of the Season 14.
 
-Use raw features (as calculated)  
-Use weighted features  
-Use past/current (moving average) 
+The model works by training on a weekly time schedule, so it will consider tweets that were published during the weekly show and after until the start of the next show. The model works by training on a week in Seasons 8-13, then predicting the winner of Season 14 using data from the week.
+
+Our feature engineering included 4 steps: use raw features (as calculated), use weighted features, use a past/current feature model which is considered a moving average and use normalized features. Using the raw features
 
 Features included:  
-Demographic (age, occupation)
-Twitter mentions (total, positive, negative, neutral, with word choose, with word win)
+Demographic information (age, occupation)
+Twitter mentions incorporated with sentiment analysis (total, positive, negative, neutral, with word choose, with word win)
 Dates
 Roses
 
