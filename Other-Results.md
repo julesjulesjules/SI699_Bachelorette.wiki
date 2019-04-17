@@ -22,6 +22,9 @@ These results were obtained by creating a system that randomly chose a contestan
 
 ## Demographic/Show Information & Weighted Raw Twitter Data
 
+### Predicting the Winner
+[[https://github.com/julesjulesjules/SI699_Bachelorette/blob/master/wiki_images/Random%20Forest%20-%20Weighted%20Sentiment%20-%20Winner.png]]
+
 ### Predicting the Top Three
 [[https://github.com/julesjulesjules/SI699_Bachelorette/blob/master/wiki_images/Random%20Forest%20-%20Weighted%20Sentiment%20-%20Top%20Three.png]]
 
