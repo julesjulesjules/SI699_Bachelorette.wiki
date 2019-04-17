@@ -12,9 +12,7 @@ NOTES: (To remove when page is finished)
 https://www.kaggle.com/fivethirtyeight/fivethirtyeight-bachelorette-dataset/version/4  
 Downloaded on 1/22/2019
 
-**bachelors.csv**  
-**bachelorettes.csv**  
-**bachelor-contestants.csv**  
+**bachelorettes.csv**   
 **bachelorette-contestants.csv**  
 https://www.kaggle.com/brianbgonz/the-bachelorette-contestants  
 Downloaded on 1/22/2019  
@@ -24,7 +22,8 @@ Data taken from each season's bachelorette Wikipedia page
 Accessed from https://en.wikipedia.org/wiki/The_Bachelorette
 
 **ette_cont_occ_group.csv**  
-
+File contains occupation grouping data (see below for details)  
+(Where did this file come from? Munging.ipynb?)
 
 DEMOGRAPHIC DATASET - manually edited to ensure better matching (periods removed from abbreviated nicknames, X's added for missing last names, occupation grouping added, first names changed to nicknames used in contest)
 
