@@ -24,6 +24,9 @@ These results were obtained by creating a system that randomly chose a contestan
 
 ## Demographic/Show Information & Raw Past/Current Twitter Data
 
+### Predicting the Top Three
+[[https://github.com/julesjulesjules/SI699_Bachelorette/blob/master/wiki_images/Random%20Forest%20-%20PastCurrent%20-%20Top%20Three.png]]
+
 ## Demographic/Show Information & Weighted Raw Past/Current Twitter Data
 
 ## Demographic/Show Information & Normalized Twitter Data
