@@ -1,7 +1,8 @@
 Summary of our best system, the results, and what that means.
 I'm thinking this would be like the method + results + discussion section 
 
-**Week 1 Predictions **
+**Week 1 Predictions**  
+
 | Winner Accuracy|Random Forest|Naive Bayes|
 |----------|-------------|------|
 | Random Baseline |  0.93 | - |
@@ -11,7 +12,8 @@ I'm thinking this would be like the method + results + discussion section
 | Normalized |0.96|0.93|
 |Past/Current Twitter|0.96|0.86|
 
-**Week 5 Predictions **
+**Week 5 Predictions**  
+
 | Winner Accuracy|Random Forest|Naive Bayes|
 |----------|-------------|------|
 | Random Baseline |  1 | - |
@@ -21,7 +23,8 @@ I'm thinking this would be like the method + results + discussion section
 | Normalized |0.92|0.83|
 |Past/Current Twitter|0.92|0.83|
 
-**Week 1 Predictions **
+**Week 1 Predictions**  
+
 | Top Three Accuracy|Random Forest|Naive Bayes|
 |----------|-------------|------|
 | Random Baseline |  0 | - |
@@ -31,7 +34,8 @@ I'm thinking this would be like the method + results + discussion section
 | Normalized |0.93|0.79|
 |Past/Current Twitter|0.89|0.82|
 
-**Week 5 Predictions **
+**Week 5 Predictions **  
+
 | Top Three Accuracy|Random Forest|Naive Bayes|
 |----------|-------------|------|
 | Random Baseline |  0.67 | - |
