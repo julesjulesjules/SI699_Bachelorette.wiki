@@ -10,3 +10,9 @@ Week 1 Predictions
 |Weighted|0.96|0.86|  
 |Normalized|0.96|0.93|  
 |Past/Current Twitter|0.96|0.86|  
+
+| Tables   |      Are      |  Cool |
+|----------|-------------|------|
+| col 1 is |  left-aligned | $1600 |
+| col 2 is |    centered   |   $12 |
+| col 3 is | right-aligned |    $1 |
