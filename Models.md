@@ -1,5 +1,9 @@
-Results/comments from the other processes we tried
-Predicting the Winner & Predicting Top 3?
+Trained on previous 6 seasons to predict the winner of a new season
+Sequential prediction based on the information available at the time
+
+Ex. To predict the winner of the new season after week one, we train the model on week one data from all previous seasons. 
+
+***
 
 # Baseline: Random
 These results were obtained by creating a system that randomly chose a contestant each week over the course of a season.
