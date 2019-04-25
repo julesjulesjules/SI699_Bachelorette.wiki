@@ -42,3 +42,9 @@
 | Weighted |0.75| 0.42|
 | Normalized |0.67|0.33|
 |Past/Current Twitter|0.92|0.42|
+
+***
+Prediction of the top 3 contestants is slightly better at week 1 than at week 5. Accuracy is inflated due to the high number of negatives predicted correctly (i.e.- 22 correctly predicted not in the top three)
+***
+
+
