@@ -4,6 +4,9 @@ Sequential prediction based on the information available at the time
 Ex. To predict the winner of the new season after week one, we train the model on week one data from all previous seasons. 
 
 ***
+In the Random Forest Models,improvement was seen from Random Baseline to Demographic & Show Information. Not much improvement was seen after adding Twitter Data.
+A Naive Bayes model produced similar results, with no notable improvement from the Demographic & Show information model.
+***
 
 # Baseline: Random
 These results were obtained by creating a system that randomly chose a contestant each week over the course of a season.
