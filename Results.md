@@ -47,4 +47,27 @@
 Prediction of the top 3 contestants is slightly better at week 1 than at week 5. Accuracy is inflated due to the high number of negatives predicted correctly (i.e.- 22 correctly predicted not in the top three)
 ***
 
+## How Many Winners Each Model Combination Chose, Each Week
 
+|Weights|Choice|Sentiment|TweetForm|Model|Week1|Week2|Week3|Week4|Week5|Week6|Week7|Week8|Week9|Week10|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+NoWeights| Top3| NoSentiment| FullTweets| RandomForest|0|1.0|2.0|1.0|2.0|3.0|3.0|3.0|3.0|2.0
+NoWeights| Top3| YesSentiment| FullTweets| RandomForest|0|0.0|0.0|2.0|2.0|3.0|3.0|4.0|3.0|2.0
+WeeklyWeights| Top3| YesSentiment| FullTweets| RandomForest|0|0.0|0.0|2.0|3.0|3.0|3.0|4.0|3.0|2.0
+NoWeights| Top3| YesSentiment| NormalizedTweets| RandomForest|0|1.0|2.0|1.0|2.0|3.0|3.0|3.0|3.0|2.0
+NoWeights| Top3| YesSentiment| PastCurrentTweets| RandomForest|0|0.0|0.0|2.0|2.0|0.0|3.0|4.0|3.0|2.0
+NoWeights| Winner| NoSentiment| FullTweets| RandomForest|0|0.0|0.0|0.0|0.0|0.0|0.0|0.0|0.0|0.0
+NoWeights| Winner| YesSentiment| FullTweets| RandomForest|0|0.0|0.0|0.0|0.0|0.0|0.0|0.0|0.0|1.0
+WeeklyWeights| Winner| YesSentiment| FullTweets| RandomForest|0|0.0|0.0|0.0|0.0|0.0|0.0|0.0|0.0|2.0
+NoWeights| Winner| YesSentiment| NormalizedTweets| RandomForest|0|0.0|0.0|0.0|0.0|0.0|0.0|0.0|0.0|0.0
+NoWeights| Winner| YesSentiment| PastCurrentTweets| RandomForest|0|0.0|0.0|0.0|0.0|0.0|0.0|0.0|0.0|0.0
+NoWeights| Top3| NoSentiment| FullTweets| NaiveBayes|4|3.0|3.0|3.0|3.0|3.0|4.0|3.0|3.0|2.0
+NoWeights| Top3| YesSentiment| FullTweets| NaiveBayes|4|3.0|2.0|11.0|6.0|4.0|4.0|3.0|3.0|2.0
+WeeklyWeights| Top3| YesSentiment| FullTweets| NaiveBayes|4|3.0|2.0|11.0|6.0|4.0|4.0|3.0|3.0|2.0
+NoWeights| Top3| YesSentiment| NormalizedTweets| NaiveBayes|4|3.0|3.0|3.0|3.0|3.0|4.0|3.0|3.0|2.0
+NoWeights| Top3| YesSentiment| PastCurrentTweets| NaiveBayes|4|3.0|2.0|14.0|4.0|3.0|4.0|3.0|3.0|2.0
+NoWeights| Winner| NoSentiment| FullTweets| NaiveBayes]|2|1.0|1.0|1.0|1.0|0.0|0.0|0.0|0.0|0.0
+NoWeights| Winner| YesSentiment| FullTweets| NaiveBayes]|3|2.0|2.0|2.0|1.0|0.0|0.0|0.0|0.0|0.0
+WeeklyWeights| Winner| YesSentiment| FullTweets| NaiveBayes|3|2.0|2.0|2.0|1.0|0.0|0.0|0.0|0.0|0.0
+NoWeights| Winner| YesSentiment| NormalizedTweets| NaiveBayes|2|1.0|1.0|1.0|1.0|0.0|0.0|0.0|0.0|0.0
+NoWeights| Winner| YesSentiment| PastCurrentTweets| NaiveBayes|3|2.0|2.0|3.0|1.0|0.0|0.0|0.0|0.0|0.0
