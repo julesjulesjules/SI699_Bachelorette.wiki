@@ -6,11 +6,11 @@ These results were obtained by creating a system that randomly chose a contestan
 
 ### Predicting the Winner
 [[https://github.com/julesjulesjules/SI699_Bachelorette/blob/master/wiki_images/Baseline%20-%20Winner.png]]  
-(1-2 sentences of commentary) 
+ 
 
 ### Predicting the Top Three Contestants
 [[https://github.com/julesjulesjules/SI699_Bachelorette/blob/master/wiki_images/Baseline%20-%20Top%203.png]]
-(1-2 sentences of commentary) 
+
 
 ***
 
@@ -83,7 +83,7 @@ These results were obtained by creating a system that randomly chose a contestan
 
 ### Predicting the Winner
 [[https://github.com/julesjulesjules/SI699_Bachelorette/blob/master/wiki_images/Naive%20Bayes%20-%20Demographic%20and%20Show%20Data%20-%20Winner.png]]
-(1-2 sentences commentary)
+
 
 ### Predicting the Top Three
 
