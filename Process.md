@@ -1,6 +1,3 @@
-1. What did we try? (essentially, the 'methods' of a paper for all the options that we tried)
-2. How does the system account for the process of the show?
-
 ***
 # Models
 **Baseline**  
@@ -24,16 +21,10 @@ To ensure that there was no data leakage and that we were using a reasonable spl
 The model works by training on a weekly time schedule, so it will consider tweets that were published during the weekly show and after until the start of the next show. The model works by training on a week in Seasons 8-13, then predicting the winner of Season 14 using data from the week.
 
 Features included:  
-Demographic information (age, occupation)
-Twitter mentions incorporated with sentiment analysis (total, positive, negative, neutral, with word choose, with word win)
-Dates (number of people included in group date)
+Demographic information (age, occupation)  
+Twitter mentions incorporated with sentiment analysis (total, positive, negative, neutral, with word choose, with word win)  
+Dates (number of people included in group date)  
 Roses (indicative of rose given to contestant by bachelorette, which guarantees them on the show until the next week)
 
 For the features, we used 4 approaches - use raw features (as calculated), use weighted features, use a past/current feature model which is considered a moving average and use normalized features. Using the raw features puts the same importance on all variables in all weeks, but does not account for the fact that features using different scales will cause some unexpected results. Weighted features is a method that places importance on specific features that implies that the selected features are more important and should therefore be accounted for more in the model. Past/current features refer to a type of weighted features method where the past variables are weighted lower than the current, implying that the more current information is most important and will be the most useful for the model. And the final approach uses normalized features to create a more level playing field for all the features.
-
-
-Variables included to train/test:
-If using sentiment option
-If using weighted option
-If using past/present option
 
